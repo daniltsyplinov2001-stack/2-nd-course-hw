@@ -23,6 +23,21 @@ body {
   overflow-x: hidden;
 }
 
+.hero__animation-track {
+  display: flex;
+  width: -moz-max-content;
+  width: max-content;
+  flex-shrink: 0;
+  animation: marquee 20s linear infinite;
+}
+.hero__animation-group {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 30px;
+  padding-right: 30px;
+  white-space: nowrap;
+}
 .hero {
   height: 800px;
   background-color: #E1FF8F;
@@ -37,7 +52,6 @@ body {
   font-weight: 700;
   width: 769px;
   height: 156px;
-  line-height: 100%;
 }
 .hero__description {
   font-weight: 400;
@@ -90,6 +104,7 @@ body {
   bottom: 225px;
 }
 .hero__animation {
+  overflow: hidden;
   display: flex;
   align-items: center;
   gap: 51px;
@@ -111,6 +126,14 @@ body {
   height: 36px;
 }
 
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
 .center {
   padding: 94px calc(50% - 600.5px) 96px calc(50% - 600.5px);
   position: relative;
@@ -283,7 +306,7 @@ body {
 .mini-games__title {
   font-size: 4rem;
   color: #fff;
-  padding-bottom: 72px;
+  padding-bottom: 40px;
 }
 .mini-games__card {
   background-color: #fff;

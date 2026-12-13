@@ -26,6 +26,25 @@ body {
 }
 
 .hero {
+
+
+
+    &__animation-track {
+        display: flex;
+        width: max-content;
+        flex-shrink: 0;
+        animation: marquee 20s linear infinite;
+    }
+
+    &__animation-group {
+        display: flex;
+        align-items: center;
+        flex-shrink: 0;
+        gap: 30px;
+        padding-right: 30px;
+        white-space: nowrap;
+    }
+
     height: 800px;
     background-color: $color-primary;
     position: relative;
@@ -40,7 +59,7 @@ body {
         font-weight: 700;
         width: 769px;
         height: 156px;
-        line-height: 100%;
+        // line-height: 100%;
     }
 
     &__description {
@@ -106,6 +125,8 @@ body {
     }
 
     &__animation {
+
+        overflow: hidden;
         display: flex;
         align-items: center;
         gap: 51px;
@@ -126,6 +147,16 @@ body {
             width: 36px;
             height: 36px;
         }
+    }
+}
+
+@keyframes marquee {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
     }
 }
 
@@ -335,7 +366,7 @@ body {
     &__title {
         font-size: 4rem;
         color: $color-white;
-        padding-bottom: 72px;
+        padding-bottom: 40px;
     }
 
     &__card {
