@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -9,8 +8,8 @@
     <link rel="stylesheet" href="css/home.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&amp;display=swap"
         rel="stylesheet">
 </head>
 
@@ -42,18 +41,36 @@
         <img src="img/heroStar3.svg" alt="" class="hero__star hero__star--bottom">
 
         <div class="hero__animation">
-            <span class="hero__animation-span">Викторина</span>
-            <img src="img/animationLineStar.png" alt="" class="hero__animation-img">
-            <span class="hero__animation-span">угадай число</span>
-            <img src="img/animationLineStar.png" alt="" class="hero__animation-img">
-            <span class="hero__animation-span">Переверни текст</span>
-            <img src="img/animationLineStar.png" alt="" class="hero__animation-img">
-            <span class="hero__animation-span">Простая арифметика</span>
-            <img src="img/animationLineStar.png" alt="" class="hero__animation-img">
-            <span class="hero__animation-span">Камень, ножницы, бумага</span>
-            <img src="img/animationLineStar.png" alt="" class="hero__animation-img">
-            <span class="hero__animation-span">Генератор случайных цветов</span>
-            <img src="img/animationLineStar.png" alt="" class="hero__animation-img">
+            <div class="hero__animation-track">
+                <div class="hero__animation-group">
+                    <span class="hero__animation-span">Викторина</span>
+                    <img src="img/animationLineStar.png" alt="" class="hero__animation-img">
+                    <span class="hero__animation-span">угадай число</span>
+                    <img src="img/animationLineStar.png" alt="" class="hero__animation-img">
+                    <span class="hero__animation-span">Переверни текст</span>
+                    <img src="img/animationLineStar.png" alt="" class="hero__animation-img">
+                    <span class="hero__animation-span">Простая арифметика</span>
+                    <img src="img/animationLineStar.png" alt="" class="hero__animation-img">
+                    <span class="hero__animation-span">Камень, ножницы, бумага</span>
+                    <img src="img/animationLineStar.png" alt="" class="hero__animation-img">
+                    <span class="hero__animation-span">Генератор случайных цветов</span>
+                    <img src="img/animationLineStar.png" alt="" class="hero__animation-img">
+                </div>
+                <div class="hero__animation-group" aria-hidden="true">
+                    <span class="hero__animation-span">Викторина</span>
+                    <img src="img/animationLineStar.png" alt="" class="hero__animation-img">
+                    <span class="hero__animation-span">угадай число</span>
+                    <img src="img/animationLineStar.png" alt="" class="hero__animation-img">
+                    <span class="hero__animation-span">Переверни текст</span>
+                    <img src="img/animationLineStar.png" alt="" class="hero__animation-img">
+                    <span class="hero__animation-span">Простая арифметика</span>
+                    <img src="img/animationLineStar.png" alt="" class="hero__animation-img">
+                    <span class="hero__animation-span">Камень, ножницы, бумага</span>
+                    <img src="img/animationLineStar.png" alt="" class="hero__animation-img">
+                    <span class="hero__animation-span">Генератор случайных цветов</span>
+                    <img src="img/animationLineStar.png" alt="" class="hero__animation-img">
+                </div>
+            </div>
         </div>
     </section>
 
@@ -158,14 +175,14 @@
 
 
                 <article class="games__card games__card--middle">
-                    <a href="#block__five" >
+                    <a href="#block__five">
                         <div class="games__images-box games__images-box--green">
                             <img src="img/gameBlock5.png" alt="" class="games__img">
                         </div>
 
                         <div class="games__description-box">
                             <span class="games__number">Игра № 5</span>
-                            <h2 class="games__card-title">Простая викторина</h2>
+                            <h2 class="games__card-title">Викторина</h2>
                         </div>
                     </a>
 
@@ -185,7 +202,7 @@
 
                         <div class="games__description-box">
                             <span class="games__number">Игра № 6</span>
-                            <h2 class="games__card-title">Генератор случайных цветов</h2>
+                            <h2 class="games__card-title">Генератор случайных <br> цветов</h2>
                         </div>
                     </a>
 
@@ -193,7 +210,7 @@
                         <p class="games__text">Игра, в которой при клике на кнопку фон страницы меняется на
                             случайный.
                         </p>
-                        <button class="games__play">Играть!</button>
+                        <button class="games__play" onclick="changeBackground()">Играть!</button>
                     </div>
                 </article>
 
@@ -258,7 +275,7 @@
 
             <article id="block__five" class="mini-games__card">
                 <div class="mini-games__card-content">
-                    <h3 class="mini-games__card-title">Простая викторина</h3>
+                    <h3 class="mini-games__card-title">Викторина</h3>
                     <p class="mini-games__card-description">
                         Отвечай на вопросы викторины с вариантами ответов.
                     </p>
@@ -274,11 +291,11 @@
                     <img src="img/gameBlock6.png" alt="" class="mini-games__img">
                 </div>
                 <div class="mini-games__card-content">
-                    <h3 class="mini-games__card-title">Генератор случайных цветов</h3>
+                    <h3 class="mini-games__card-title">Генератор случайных <br> цветов</h3>
                     <p class="mini-games__card-description">
                         Игра, в которой при клике на кнопку фон страницы меняется на случайный.
                     </p>
-                    <button class="mini-games__card-play">Играть!</button>
+                    <button class="mini-games__card-play" onclick="changeBackground()">Играть!</button>
                 </div>
             </article>
         </section>
@@ -288,8 +305,10 @@
         <p class="footer__copyright">Все права защищены.</p>
     </footer>
 
-    <script src="js/hw-6.js"></script>
-    <script src="js/hw-7.js"></script>
+    <script src="js/main.js"></script>
+
+
+
 </body>
 
 </html>
